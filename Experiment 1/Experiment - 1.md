@@ -94,7 +94,8 @@ Where:
 
 ## Graph (plotted from observed readings)
 
-<img width="720" alt="Zener diode V-I characteristics" src="images/exp1_zener_vi.png" />
+<img width="1200" height="825" alt="exp1_zener_vi" src="https://github.com/user-attachments/assets/1a0e0126-f157-4f53-8023-23a067174ce3" />
+
 
 ## Calculations
 
@@ -143,4 +144,3 @@ Thus, the forward and reverse V-I characteristics of the Zener diode were studie
 - Reverse (Zener) resistance R<sub>R</sub> ≈ 13.3 Ω
 - Forward cut-in voltage ≈ 0.6 V
 - Zener breakdown voltage V<sub>Z</sub> ≈ 4.0 V
-
